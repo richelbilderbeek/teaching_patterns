@@ -154,7 +154,6 @@ Solution:
 - Make the learning of the learners visible, so you can conclude how
   effective your teaching was
 
-
 ### Deluge
 
 ![Deluge](deluge.svg)
@@ -418,15 +417,47 @@ Solution:
   Discuss the concepts at the right time, limit moving things to the future.
 
 
+## Smelling the air in the oven
+
+<!-- Metaphores that are more self-defeating: -->
+<!-- Blowing out a candle to see how bright the room was -->
+<!-- Unplugging a refrigerator to hear if the motor is running -->
+
+When one is baking a cake and one likes the smell of cake,
+it is tempting to open the oven mid-bake. Smelling the cake,
+however, gives no information if the cake is done (for that, you need to
+**look** inside the oven), but it may ruin this process.
+
+When you interrupt the learners' thinking by starting to talk.
+This can be for many reasons, such as the teacher
+feeling uncomfortable with silence or the teacher being bored.
+
+Problem:
+
+- Learners need time to think
+
+Solution:
+
+- Schedule time for the learners to think.
+- Provide mechanisms for the learners to
+  initiate a question to you if they have any.
+
 ## Subatomic teaching
+
+In our human experience, we rarely need to know how reality
+behaves at a sub-atomic level. For example, parents never tell their kids
+which sub-atomic processes to watch out for when going outside and play.
+Our teaching should also be at the right level of detail.
 
 When you teach in more detail than is relevant.
 
 - Teacher: the water molecule consists out of hydrogen and
-  oxygen.
+  oxygen atoms.
+  <span style="color:red">
   Hydrogen has one proton and one electron,
   but it can also have one or two more neutrons.
   Oxygen has 8 protons, 8 electrons and 8-10 neutrons.
+  </span>
   What kind of gases can theoretically form from water?
 
 Problem:
@@ -437,9 +468,12 @@ Solution:
 
 - Remove the irrelevant details 
 
-## Submarine in river
+## Submarine in a shallow stream
 
 ![Submarine in river](submarine_in_river.svg)
+
+For diving in a shallow stream, one does not need a submarine:
+simply holding your breath will do.
 
 When you teach at a deeper Bloom level than the exercises
 require: one takes a submarine to dive to the bottom of a river.
