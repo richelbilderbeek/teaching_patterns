@@ -49,7 +49,13 @@ flowchart TD
 
 ## Backwards design
 
-![Backwards design image](backward_design_phases_nature.png)
+=== "Google Gemini"
+
+    ![Backwards design image](backward_design_phases_nature.png)
+
+=== "Claude"
+
+    ![Backwards design image](claude_backwards_design.svg)
 
 When designing a new lesson, starting with the goal
 in mind.
@@ -60,7 +66,13 @@ Related patterns:
 
 ## Teaching cycle
 
-![Teaching cycle](teaching_cycle.svg)
+=== "Google Gemini"
+
+    ![Teaching cycle](teaching_cycle.svg)
+
+=== "Claude"
+
+    ![Teaching cycle](claude_teaching_cycle.svg)
 
 E.g. the evidence-based teaching cycle from Bell:
 
@@ -90,7 +102,13 @@ classDiagram
 
 ## Car engine
 
-![Car engine](car_engine.svg)
+=== "Google Gemini"
+
+    ![Car engine](car_engine.svg)
+
+=== "Claude"
+
+    ![Car engine](claude_car_engine.svg)
 
 When all the phases of a teaching cycle are about the same learning
 outcomes at the same Bloom level, similar to a car engine in which each
@@ -134,7 +152,13 @@ classDiagram
 
 ## Dark Cave
 
-![Dark Cave](dark_cave.svg)
+=== "Google Gemini"
+
+    ![Dark Cave](dark_cave.svg)
+
+=== "Claude"
+
+    ![Dark Cave](claude_dark_cave.svg)
 
 When you teach without monitoring your effectiveness,
 similar to teaching painting in a dark cave: you cannot see
@@ -156,7 +180,13 @@ Solution:
 
 ### Deluge
 
-![Deluge](deluge.svg)
+=== "Google Gemini"
+
+    ![Deluge](deluge.svg)
+
+=== "Claude"
+
+    ![Deluge](claude_deluge.svg)
 
 If the exercise is to lift a foot,
 there needs to be little talk: just lift that foot!
@@ -184,6 +214,8 @@ Solution:
   do the exercise
 
 ## Fata Morgana
+
+![Fata Morgana](claude_fata_morgana.svg)
 
 When many things are compared, without the visual aid of a table or graph.
 Like a Fata Morgana, it is only air (i.e. sound).
@@ -216,7 +248,13 @@ Related patterns:
 
 ## Fishing expedition
 
-![Fishing expedition](fishing_expedition.svg)
+=== "Google Gemini"
+
+    ![Fishing expedition](fishing_expedition.svg)
+
+=== "Claude"
+
+    ![Fishing expedition](claude_fishing_expedition.svg)
 
 ```mermaid
 classDiagram
@@ -269,7 +307,13 @@ Solution:
 
 ## Forwards design
 
-![Forwards design image](forward_design_phases_nature.png)
+=== "Google Gemini"
+
+    ![Forwards design image](forward_design_phases_nature.png)
+
+=== "Claude"
+
+    ![Forwards design image](claude_forwards_design.svg)
 
 When designing a new lesson, starting with the core of the course content.
 
@@ -288,7 +332,13 @@ Related patterns:
 
 ## Harry Potter spell class
 
-![Spell class](spell_class.svg)
+=== "Google Gemini"
+
+    ![Spell class](spell_class.svg)
+
+=== "Claude"
+
+    ![Spell class](claude_spell_class.svg)
 
 When too many new technical terms are used at the same time,
 making it sound as if in an Harry Potter spell class.
@@ -326,7 +376,13 @@ Related pattens:
 
 ## History class
 
-![Archeology class](archeology_class.svg)
+=== "Google Gemini"
+
+    ![Archeology class](archeology_class.svg)
+
+=== "Claude"
+
+    ![Archeology class](claude_history_class.svg)
 
 If the theory discusses things that are now longer relevant.
 
@@ -347,7 +403,13 @@ Solution:
 
 ## Horse without carriage
 
-![Horse without carriage](horse_without_carriage.svg)
+=== "Google Gemini"
+
+    ![Horse without carriage](horse_without_carriage.svg)
+
+=== "Claude"
+
+    ![Horse without carriage](claude_horse_without_carriage.svg)
 
 If you start teaching without building rapport (i.e. a connection with the
 learners).
@@ -371,7 +433,13 @@ Solution:
 
 ## No rope
 
-![No rope](no_rope.svg)
+=== "Google Gemini"
+
+    ![No rope](no_rope.svg)
+
+=== "Claude"
+
+    ![No rope](claude_no_rope.svg)
 
 When you teach at a lower Bloom level than the exercises
 require: the teacher provides no rope to climb a mountain
@@ -394,7 +462,13 @@ Solution:
 
 ## Nostradamus teaching
 
-![Nostradamus teaching](nostradamus_teaching.svg)
+=== "Google Gemini"
+
+    ![Nostradamus teaching](nostradamus_teaching.svg)
+
+=== "Claude"
+
+    ![Nostradamus teaching](claude_nostradamus_teaching.svg)
 
 When you forward your own teaching to the future.
 
@@ -418,6 +492,8 @@ Solution:
 
 
 ## Smelling the air in the oven
+
+![Smelling the air in the oven](claude_smelling_the_air_in_the_oven.svg)
 
 <!-- Metaphores that are more self-defeating: -->
 <!-- Blowing out a candle to see how bright the room was -->
@@ -443,6 +519,8 @@ Solution:
   initiate a question to you if they have any.
 
 ## Subatomic teaching
+
+![Subatomic teaching](claude_subatomic_teaching.svg)
 
 In our human experience, we rarely need to know how reality
 behaves at a sub-atomic level. For example, parents never tell their kids
@@ -470,7 +548,13 @@ Solution:
 
 ## Submarine in a shallow stream
 
-![Submarine in river](submarine_in_river.svg)
+=== "Google Gemini"
+
+    ![Submarine in river](submarine_in_river.svg)
+
+=== "Claude"
+
+    ![Submarine in river](claude_submarine_in_river.svg)
 
 For diving in a shallow stream, one does not need a submarine:
 simply holding your breath will do.
@@ -495,7 +579,13 @@ Solution:
 
 ## Wrong lighthouse
 
-![Wrong lighthouse](wrong_lighthouse.svg)
+=== "Google Gemini"
+
+    ![Wrong lighthouse](wrong_lighthouse.svg)
+
+=== "Claude"
+
+    ![Wrong lighthouse](claude_wrong_lighthouse.svg)
 
 When you listen to the wrong information to improve your teaching,
 similar to a boat going to the wrong lighthouse.
