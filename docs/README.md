@@ -47,7 +47,7 @@ flowchart TD
 ## Patterns
 
 
-## Backwards design
+## Backwards design <!-- Alternative name: Summit-first planning -->
 
 === "Google Gemini"
 
@@ -64,7 +64,7 @@ Related patterns:
 
 - Opposite: [Forwards design](#forwards-design).
 
-## Teaching cycle
+## Teaching cycle <!-- Alternative name: The learning loop -->
 
 === "Google Gemini"
 
@@ -100,7 +100,7 @@ classDiagram
     Repeat --> Prior
 ```
 
-## Car engine
+## Car engine <!-- Alternative name: All pistons, one crankshaft -->
 
 === "Google Gemini"
 
@@ -150,7 +150,7 @@ classDiagram
 
 ## Anti-patterns
 
-## Dark Cave
+## Dark Cave <!-- Alternative name: Painting blindfolded -->
 
 === "Google Gemini"
 
@@ -178,7 +178,7 @@ Solution:
 - Make the learning of the learners visible, so you can conclude how
   effective your teaching was
 
-### Deluge
+### Deluge <!-- Alternative name: A firehose for a sip -->
 
 === "Google Gemini"
 
@@ -213,7 +213,7 @@ Solution:
 - Limit the amount of details added beyond what is needed to be able to
   do the exercise
 
-## Fata Morgana
+## Fata Morgana <!-- Alternative name: The spoken spreadsheet -->
 
 ![Fata Morgana](claude_fata_morgana.svg)
 
@@ -246,7 +246,7 @@ Related patterns:
 
 - Co-occurs easily with [Harry Potter spell class](#harry-potter-spell-class).
 
-## Fishing expedition
+## Fishing expedition <!-- Alternative name: Casting lines everywhere -->
 
 === "Google Gemini"
 
@@ -305,7 +305,7 @@ Solution:
 - Consider if the content is a part-of the topic.
   If needed, increase the scope of the topic.
 
-## Forwards design
+## Forwards design <!-- Alternative name: Packing without a destination -->
 
 === "Google Gemini"
 
@@ -330,7 +330,7 @@ Related patterns:
 
 - Opposite: [Backwards design](#backwards-design).
 
-## Harry Potter spell class
+## Harry Potter spell class <!-- Alternative name: Jargon avalanche -->
 
 === "Google Gemini"
 
@@ -374,7 +374,7 @@ Related pattens:
 
 - Co-occurs easily with [Fata Morgana](#fata-morgana)
 
-## History class
+## History class <!-- Alternative name: Museum tour -->
 
 === "Google Gemini"
 
@@ -401,7 +401,7 @@ Solution:
 - Remove all references to the past that have no relevance
   to the exercises
 
-## Horse without carriage
+## Horse without carriage <!-- Alternative name: The runaway lecturer -->
 
 === "Google Gemini"
 
@@ -431,7 +431,7 @@ Solution:
 - Interact with the learners to make sure they follow along
 
 
-## No rope
+## No rope <!-- Alternative name: The missing ladder -->
 
 === "Google Gemini"
 
@@ -460,7 +460,7 @@ Solution:
 
 - Match the level of explanation with the level of the question
 
-## Nostradamus teaching
+## Nostradamus teaching <!-- Alternative name: The IOU explanation -->
 
 === "Google Gemini"
 
@@ -491,7 +491,7 @@ Solution:
   Discuss the concepts at the right time, limit moving things to the future.
 
 
-## Smelling the air in the oven
+## Smelling the air in the oven <!-- Alternative name: Opening the oven too early -->
 
 ![Smelling the air in the oven](claude_smelling_the_air_in_the_oven.svg)
 
@@ -518,7 +518,7 @@ Solution:
 - Provide mechanisms for the learners to
   initiate a question to you if they have any.
 
-## Subatomic teaching
+## Subatomic teaching <!-- Alternative name: Microscope at the playground -->
 
 ![Subatomic teaching](claude_subatomic_teaching.svg)
 
@@ -546,7 +546,7 @@ Solution:
 
 - Remove the irrelevant details 
 
-## Submarine in a shallow stream
+## Submarine in a shallow stream <!-- Alternative name: Scuba gear for a puddle -->
 
 === "Google Gemini"
 
@@ -577,7 +577,7 @@ Solution:
 
 - Match the level of explanation with the level of the question
 
-## Wrong lighthouse
+## Wrong lighthouse <!-- Alternative name: Steering by applause -->
 
 === "Google Gemini"
 
