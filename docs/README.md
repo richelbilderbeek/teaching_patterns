@@ -201,6 +201,9 @@ Related patterns:
 
 - Declaring the race won: this is assuming the teaching has
   been effective at the end, without monitoring
+- Work Comes First: this is the choice of a teacher
+  to not actively monitor the progress of the learners
+  to do his/her own work
 
 ### Declaring the race won <!-- Alternative name: The premature victory lap -->
 
@@ -673,6 +676,25 @@ Problem:
 Solution:
 
 - Match the level of explanation with the level of the question
+
+## Work Comes First
+
+When a teacher gives an exercises and
+starts to work on his/her own work directly.
+
+Problem:
+
+- It suggest the teacher is not available and/or does
+  not care about the learners
+
+Solution:
+
+- Be there for the learners during your own exercise
+
+Related pattern:
+
+- Dark Cave: this is not monitoring the progress of the
+  learners in general
 
 ## Wrong lighthouse <!-- Alternative name: Steering by applause -->
 
