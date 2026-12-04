@@ -155,6 +155,22 @@ classDiagram
     LearningOutcome: level
 ```
 
+## Hatching the egg
+
+A hen takes the time to hatch an egg;
+it cannot be speed up or rushed.
+
+When a teacher waits for learning to occur,
+by being available, yet without disturbing.
+
+Related patterns:
+
+- Scheduling to breathe: the prerequisite for this
+  pattern
+- Scheduling an extra meter: in this anti-pattern,
+  content is crammed, so this pattern will never
+  occur
+
 ## Scheduling to breathe <!-- Alternative name: Room to think -->
 
 ![Scheduling to breathe](claude_scheduling_to_breathe.svg)
