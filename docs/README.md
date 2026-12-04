@@ -14,7 +14,9 @@ flowchart TD
   car_engine
   teaching_cycle
   scheduling_to_breathe
+  hatching_the_egg
   car_engine -.- teaching_cycle
+  scheduling_to_breathe -.- |prerequisite for| hatching_the_egg
   end
 
   subgraph anti_patterns
@@ -47,6 +49,7 @@ flowchart TD
   backwards_design --- |opposite| forwards_design
   spell_class --- |co-occur often| fata_morgana
   scheduling_to_breathe --- |opposite| scheduling_an_extra_meter
+  scheduling_an_extra_meter --- |prevents| hatching_the_egg
   dark_cave --- |process vs endpoint| declaring_the_race_won
   dark_cave --- |general vs by choice| work_comes_first
   scheduling_an_extra_meter --- |both cut thinking time| smelling_the_air_in_the_oven
@@ -157,7 +160,9 @@ classDiagram
     LearningOutcome: level
 ```
 
-## Hatching the egg
+## Hatching the egg <!-- Alternative name: The patient hen -->
+
+![Hatching the egg](claude_hatching_the_egg.svg)
 
 A hen takes the time to hatch an egg;
 it cannot be speed up or rushed.
