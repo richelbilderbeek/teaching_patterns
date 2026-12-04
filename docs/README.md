@@ -148,6 +148,16 @@ classDiagram
     LearningOutcome: level
 ```
 
+## Scheduling to breathe
+
+Scheduling in such a way that learners can
+focus long enough, without feeling rushed.
+
+Related pattern:
+
+- Scheduling an extra meter: in this anti-pattern,
+  content is crammed
+
 ## Anti-patterns
 
 ## Dark Cave <!-- Alternative name: Painting blindfolded -->
@@ -524,8 +534,40 @@ Solution:
 - Reorder your talk.
   Discuss the concepts at the right time, limit moving things to the future.
 
-## Scheduling failure
+## Scheduling an extra meter
 
+In sprinting, there are certain fixed distances
+that are practiced, e.g. 100 meter and 1000 meter.
+This pattern is similar to practice sprinting 101
+meter instead.
+
+In teaching, this is scheduling a bit more time,
+to teach 'just that little bit extra content'.
+This could still be valid if scheduled well.
+However, this is an anti-pattern as this ends
+up into cramming too much content in one session.
+
+Examples:
+
+- Scheduling 5 minutes more than a typical session length,
+  because 'that may just be enough'
+
+Problems:
+
+- During sessions, either exercises (where the actual
+  learning happens) are skipped or given too little time.
+
+Solutions:
+
+- Reduce the amount of content
+- Schedule a full extra session
+
+Related patterns:
+
+- Scheduling to breathe: this is scheduling enough time
+- Smelling the air in the oven: instead of interrupting the
+  learning by a break, you interrupt by breaking the focus
+  needed for learning
 
 ## Smelling the air in the oven <!-- Alternative name: Opening the oven too early -->
 
@@ -553,6 +595,12 @@ Solution:
 - Schedule time for the learners to think.
 - Provide mechanisms for the learners to
   initiate a question to you if they have any.
+
+Related patterns:
+
+- Scheduling an extra meter: here the learners are interrupted
+  by a break or end of a session, hence they also never get
+  the proper time to think
 
 ## Subatomic teaching <!-- Alternative name: Microscope at the playground -->
 
