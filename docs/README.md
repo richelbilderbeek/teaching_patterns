@@ -15,6 +15,7 @@ flowchart TD
   teaching_cycle
   scheduling_to_breathe
   hatching_the_egg
+  conclude_the_race_won
   car_engine -.- teaching_cycle
   scheduling_to_breathe -.- |prerequisite for| hatching_the_egg
   end
@@ -51,6 +52,7 @@ flowchart TD
   scheduling_to_breathe --- |opposite| scheduling_an_extra_meter
   scheduling_an_extra_meter --- |prevents| hatching_the_egg
   dark_cave --- |process vs endpoint| declaring_the_race_won
+  conclude_the_race_won --- |opposite| declaring_the_race_won
   dark_cave --- |general vs by choice| work_comes_first
   scheduling_an_extra_meter --- |both cut thinking time| smelling_the_air_in_the_oven
 ```
@@ -160,7 +162,9 @@ classDiagram
     LearningOutcome: level
 ```
 
-## Conclude the race won
+## Conclude the race won <!-- Alternative name: The photo finish -->
+
+![Conclude the race won](claude_conclude_the_race_won.svg)
 
 When you observe that you have achieved
 your teaching goals. This can be
