@@ -13,6 +13,7 @@ flowchart TD
   backwards_design
   car_engine
   teaching_cycle
+  scheduling_to_breathe
   car_engine -.- teaching_cycle
   end
 
@@ -31,16 +32,22 @@ flowchart TD
     horse_without_carriage
     spell_class
     nostradamus_teaching
+    scheduling_an_extra_meter
+    smelling_the_air_in_the_oven
   end
   subgraph teacher_mismatch
     dark_cave
     forwards_design
     wrong_lighthouse
     fata_morgana
+    declaring_the_race_won
   end
   end
   backwards_design --- |opposite| forwards_design
   spell_class --- |co-occur often| fata_morgana
+  scheduling_to_breathe --- |opposite| scheduling_an_extra_meter
+  dark_cave --- |process vs endpoint| declaring_the_race_won
+  scheduling_an_extra_meter --- |both cut thinking time| smelling_the_air_in_the_oven
 ```
 
 
@@ -148,7 +155,9 @@ classDiagram
     LearningOutcome: level
 ```
 
-## Scheduling to breathe
+## Scheduling to breathe <!-- Alternative name: Room to think -->
+
+![Scheduling to breathe](claude_scheduling_to_breathe.svg)
 
 Scheduling in such a way that learners can
 focus long enough, without feeling rushed.
@@ -193,7 +202,9 @@ Related patterns:
 - Declaring the race won: this is assuming the teaching has
   been effective at the end, without monitoring
 
-### Declaring the race won
+### Declaring the race won <!-- Alternative name: The premature victory lap -->
+
+![Declaring the race won](claude_declaring_the_race_won.svg)
 
 When the teacher declares that the learners have learned
 something.
@@ -534,7 +545,9 @@ Solution:
 - Reorder your talk.
   Discuss the concepts at the right time, limit moving things to the future.
 
-## Scheduling an extra meter
+## Scheduling an extra meter <!-- Alternative name: Just one more slide -->
+
+![Scheduling an extra meter](claude_scheduling_an_extra_meter.svg)
 
 In sprinting, there are certain fixed distances
 that are practiced, e.g. 100 meter and 1000 meter.
