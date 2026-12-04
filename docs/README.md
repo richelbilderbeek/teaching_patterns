@@ -157,6 +157,19 @@ classDiagram
     LearningOutcome: level
 ```
 
+## Conclude the race won
+
+When you observe that you have achieved
+your teaching goals. This can be
+in any way and at any time.
+
+Related patterns:
+
+- Declaring the race won: this anti-pattern is about
+  assuming your teaching goals, without any
+  observations or measurements
+
+
 ## Hatching the egg
 
 A hen takes the time to hatch an egg;
@@ -251,6 +264,9 @@ Solution:
 
 Related pattern:
 
+- Conclude the race won: this pattern is about
+  measuring/observing that the learning
+  outcomes are reached
 - Dark Cave: this is the process (i.e. not the endpoint)
   of unmonitored teaching 
 
