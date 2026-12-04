@@ -178,6 +178,40 @@ Solution:
 - Make the learning of the learners visible, so you can conclude how
   effective your teaching was
 
+Related patterns:
+
+- Declaring the race won: this is assuming the teaching has
+  been effective at the end, without monitoring
+
+### Declaring the race won
+
+When the teacher declares that the learners have learned
+something.
+
+Example monologue:
+
+- Teacher: [One hour monologue] Now you have learned
+  advanced quantummechanics.
+- Teacher: [One hour monologue] Now I have taught you
+  advanced quantummechanics.
+
+Problem:
+
+- It is unknown if the learners have actually learned what
+  what just being taught. 
+
+Solution:
+
+- Monitor the progress of the learners
+- Use correct language: 'Now you have heard me talk about
+  quantum mechanics' or 'Now I have talked about
+  quantum mechanics'
+
+Related pattern:
+
+- Dark Cave: this is the process (i.e. not the endpoint)
+  of unmonitored teaching 
+
 ### Deluge <!-- Alternative name: A firehose for a sip -->
 
 === "Google Gemini"
@@ -489,6 +523,8 @@ Solution:
 
 - Reorder your talk.
   Discuss the concepts at the right time, limit moving things to the future.
+
+## Scheduling failure
 
 
 ## Smelling the air in the oven <!-- Alternative name: Opening the oven too early -->
