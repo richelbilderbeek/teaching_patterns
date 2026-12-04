@@ -41,12 +41,14 @@ flowchart TD
     wrong_lighthouse
     fata_morgana
     declaring_the_race_won
+    work_comes_first
   end
   end
   backwards_design --- |opposite| forwards_design
   spell_class --- |co-occur often| fata_morgana
   scheduling_to_breathe --- |opposite| scheduling_an_extra_meter
   dark_cave --- |process vs endpoint| declaring_the_race_won
+  dark_cave --- |general vs by choice| work_comes_first
   scheduling_an_extra_meter --- |both cut thinking time| smelling_the_air_in_the_oven
 ```
 
@@ -677,7 +679,9 @@ Solution:
 
 - Match the level of explanation with the level of the question
 
-## Work Comes First
+## Work Comes First <!-- Alternative name: Headphones on -->
+
+![Work Comes First](claude_work_comes_first.svg)
 
 When a teacher gives an exercises and
 starts to work on his/her own work directly.
